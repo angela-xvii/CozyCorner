@@ -1,0 +1,602 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>The Cozy Corner | Home & Living</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<nav class="navbar navbar-expand-lg navbar-light sticky-top">
+    <div class="container">
+
+        <a class="navbar-brand" href="#home">
+            <i class="bi bi-house-heart-fill"></i>
+            The Cozy Corner
+            <small>HOME & LIVING</small>
+        </a>
+
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainNavbar">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNavbar">
+
+            <ul class="navbar-nav mx-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="#home">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#about">About</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#products">Products</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#contact">Contact</a>
+                </li>
+
+            </ul>
+
+            <button class="btn cart-button"
+                data-bs-toggle="modal"
+                data-bs-target="#cartModal">
+
+                <i class="bi bi-bag"></i>
+                My Cart
+
+                <span id="cartCount" class="badge rounded-pill">
+                    0
+                </span>
+
+            </button>
+
+        </div>
+    </div>
+</nav>
+
+
+<!-- ================= HOME SECTION ================= -->
+
+<section id="home" class="hero-section">
+
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <div class="col-lg-6 hero-content">
+
+                <span class="hero-label">
+                    MAKE YOUR SPACE FEEL LIKE HOME
+                </span>
+
+                <h1>
+                    Find Comfort in
+                    <span>Every Corner.</span>
+                </h1>
+
+                <p>
+                    Discover beautiful home essentials, timeless
+                    decorations, and cozy pieces that make every
+                    space feel special.
+                </p>
+
+                <a href="#products" class="btn primary-button">
+                    Explore Products
+                    <i class="bi bi-arrow-right"></i>
+                </a>
+
+            </div>
+
+            <div class="col-lg-6 hero-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1000"
+                    alt="Beautiful cozy living room"
+                    class="img-fluid"
+                >
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= FEATURES ================= -->
+
+<section class="features-section">
+
+    <div class="container">
+
+        <div class="row text-center g-4">
+
+            <div class="col-md-4">
+
+                <i class="bi bi-box-seam feature-icon"></i>
+
+                <h5>Quality Products</h5>
+
+                <p>Carefully selected home essentials.</p>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <i class="bi bi-heart feature-icon"></i>
+
+                <h5>Made for Comfort</h5>
+
+                <p>Beautiful pieces for everyday living.</p>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <i class="bi bi-house feature-icon"></i>
+
+                <h5>Inspired Living</h5>
+
+                <p>Make every corner feel like home.</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= PRODUCTS SECTION ================= -->
+
+<section id="products" class="products-section">
+
+    <div class="container">
+
+        <div class="section-heading text-center">
+
+            <span>OUR COLLECTION</span>
+
+            <h2>Explore Our Products</h2>
+
+            <p>
+                Find everything you need to create your cozy space.
+            </p>
+
+        </div>
+
+        <!-- Search and Filter -->
+
+        <div class="row g-3 mb-4">
+
+            <div class="col-md-8">
+
+                <div class="input-group search-box">
+
+                    <span class="input-group-text">
+                        <i class="bi bi-search"></i>
+                    </span>
+
+                    <input
+                        type="text"
+                        id="searchInput"
+                        class="form-control"
+                        placeholder="Search home products..."
+                    >
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <select id="categoryFilter" class="form-select">
+
+                    <option value="all">All Categories</option>
+
+                    <option value="Living Room">
+                        Living Room Essentials
+                    </option>
+
+                    <option value="Bedroom">
+                        Bedroom Essentials
+                    </option>
+
+                    <option value="Kitchen">
+                        Kitchen & Dining
+                    </option>
+
+                    <option value="Decorations">
+                        Home Decorations
+                    </option>
+
+                    <option value="Bathroom">
+                        Bathroom & Storage
+                    </option>
+
+                </select>
+
+            </div>
+
+        </div>
+
+        <!-- Product Count -->
+
+        <div class="d-flex justify-content-between align-items-center mb-3">
+
+            <p class="text-muted mb-0">
+                Our Home & Living Collection
+            </p>
+
+            <span class="product-count">
+                100 Products
+            </span>
+
+        </div>
+
+        <!-- JavaScript Displays All 100 Products Here -->
+
+        <div class="row" id="productContainer">
+
+            <div class="col-12 text-center py-5">
+                <div class="spinner-border" role="status"></div>
+                <p class="mt-2">Loading products...</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= ABOUT SECTION ================= -->
+
+<section id="about" class="about-section">
+
+    <div class="container">
+
+        <div class="row align-items-center g-5">
+
+            <div class="col-lg-6">
+
+                <img
+                    src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=1000"
+                    alt="Cozy home interior"
+                    class="img-fluid about-image"
+                >
+
+            </div>
+
+            <div class="col-lg-6">
+
+                <span class="section-label">OUR STORY</span>
+
+                <h2>Welcome to The Cozy Corner</h2>
+
+                <p>
+                    The Cozy Corner is a home and living product
+                    showcase created for people who love beautiful,
+                    comfortable, and welcoming spaces.
+                </p>
+
+                <p>
+                    We believe that a home is more than just a place.
+                    It is where memories are created, families connect,
+                    and comfort begins.
+                </p>
+
+                <p>
+                    Explore our collection of home decorations,
+                    bedroom essentials, kitchen accessories,
+                    and storage solutions.
+                </p>
+
+                <a href="#products" class="btn primary-button">
+                    Discover Our Collection
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= NEWSLETTER ================= -->
+
+<section class="newsletter-section">
+
+    <div class="container text-center">
+
+        <h2>Make Your Home More Cozy</h2>
+
+        <p>
+            Subscribe to receive updates and home inspiration.
+        </p>
+
+        <form id="newsletterForm" class="newsletter-form">
+
+            <input
+                type="email"
+                class="form-control"
+                placeholder="Enter your email address"
+                required
+            >
+
+            <button type="submit" class="btn primary-button">
+                Subscribe
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CONTACT SECTION ================= -->
+
+<section id="contact" class="contact-section">
+
+    <div class="container">
+
+        <div class="section-heading text-center">
+
+            <span>GET IN TOUCH</span>
+
+            <h2>We'd Love to Hear From You</h2>
+
+            <p>
+                Have questions? Send us a message.
+            </p>
+
+        </div>
+
+        <div class="row justify-content-center">
+
+            <div class="col-lg-7">
+
+                <form id="contactForm" class="contact-form">
+
+                    <div class="mb-3">
+
+                        <label for="contactName" class="form-label">
+                            Your Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="contactName"
+                            class="form-control"
+                            placeholder="Enter your name"
+                            required
+                        >
+
+                    </div>
+
+                    <div class="mb-3">
+
+                        <label for="contactEmail" class="form-label">
+                            Email Address
+                        </label>
+
+                        <input
+                            type="email"
+                            id="contactEmail"
+                            class="form-control"
+                            placeholder="Enter your email"
+                            required
+                        >
+
+                    </div>
+
+                    <div class="mb-3">
+
+                        <label for="contactMessage" class="form-label">
+                            Your Message
+                        </label>
+
+                        <textarea
+                            id="contactMessage"
+                            class="form-control"
+                            rows="5"
+                            placeholder="Write your message..."
+                            required
+                        ></textarea>
+
+                    </div>
+
+                    <button type="submit" class="btn primary-button w-100">
+                        Send Message
+                        <i class="bi bi-send"></i>
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="footer-section">
+
+    <div class="container">
+
+        <div class="row g-4">
+
+            <div class="col-lg-5">
+
+                <h4>
+                    <i class="bi bi-house-heart-fill"></i>
+                    The Cozy Corner
+                </h4>
+
+                <p>
+                    Bringing comfort, warmth, and beauty
+                    into every home.
+                </p>
+
+            </div>
+
+            <div class="col-lg-3">
+
+                <h5>Quick Links</h5>
+
+                <ul class="footer-links">
+
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#contact">Contact</a></li>
+
+                </ul>
+
+            </div>
+
+            <div class="col-lg-4">
+
+                <h5>Follow Us</h5>
+
+                <div class="social-links">
+
+                    <a href="https://facebook.com/" target="_blank" rel="noopener noreferrer">
+                        <i class="bi bi-facebook"></i>
+                    </a>
+
+                    <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer">
+                        <i class="bi bi-instagram"></i>
+                    </a>
+
+                    <a href="https://pinterest.com/" target="_blank" rel="noopener noreferrer">
+                        <i class="bi bi-pinterest"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <hr>
+
+        <p class="text-center mb-0">
+            &copy; 2026 The Cozy Corner. All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+
+<!-- ================= SHOPPING CART MODAL ================= -->
+
+<div class="modal fade" id="cartModal" tabindex="-1"
+    aria-labelledby="cartModalLabel" aria-hidden="true">
+
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+
+        <div class="modal-content">
+
+            <div class="modal-header">
+
+                <h5 class="modal-title" id="cartModalLabel">
+                    <i class="bi bi-bag"></i>
+                    My Shopping Cart
+                </h5>
+
+                <button type="button" class="btn-close"
+                    data-bs-dismiss="modal"></button>
+
+            </div>
+
+            <div class="modal-body">
+
+                <div id="cartItems">
+
+                    <p class="text-center">
+                        Your shopping cart is empty.
+                    </p>
+
+                </div>
+
+                <hr>
+
+                <div class="d-flex justify-content-between">
+
+                    <h5>Total:</h5>
+
+                    <h5 id="cartTotal">₱0.00</h5>
+
+                </div>
+
+            </div>
+
+            <div class="modal-footer">
+
+                <button type="button"
+                    class="btn btn-outline-secondary"
+                    data-bs-dismiss="modal">
+                    Continue Shopping
+                </button>
+
+                <button type="button"
+                    class="btn primary-button"
+                    data-bs-dismiss="modal"
+                    onclick="alert('Thank you for shopping at The Cozy Corner! This is a demonstration checkout.')">
+                    Proceed to Checkout
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- ================= BOOTSTRAP JAVASCRIPT ================= -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- CUSTOM JAVASCRIPT -->
+
+<script src="script.js"></script>
+
+</body>
+</html>
